@@ -172,3 +172,48 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
+- auth: YlijfGmWucFyK7CWFSvhzNw9
+  name: 15|🇹🇼 台湾4|@ripaojiedian
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  port: 443
+  server: sky1.tw.fastline0927.com
+  skip-cert-verify: true
+  sni: sky1.tw.fastline0927.com
+  type: hysteria2
+  udp: true
+- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
+  name: 15|🇺🇸 美国|@ripaojiedian
+  password: RZFRJEdyQQ3JKgYhzhXjhuX1
+  port: 443
+  server: 143.203.81.124
+  skip-cert-verify: true
+  sni: us1.fastline0927.com
+  type: hysteria2
+  udp: true
+- auth: LYJ3SvPxkqdHy1HvgeJcPfFU
+  name: 15|🇰🇷 韩国2|@ripaojiedian
+  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+  port: 443
+  server: kd1.kr.fastline0927.com
+  skip-cert-verify: true
+  sni: kd1.kr.fastline0927.com
+  type: hysteria2
+  udp: true
+- auth: h_JYIv3UPQtWnndOyzshsUNJ
+  name: 15|🇯🇵 日本1|@ripaojiedian
+  password: h_JYIv3UPQtWnndOyzshsUNJ
+  port: 443
+  server: cn2.jp.fastline0927.com
+  skip-cert-verify: true
+  sni: cn2.jp.fastline0927.com
+  type: hysteria2
+  udp: true
+- auth: UTMHi2CdZDhmWKEeBcdL9r3q
+  name: 15|🇸🇬 新加坡2|@ripaojiedian
+  password: UTMHi2CdZDhmWKEeBcdL9r3q
+  port: 443
+  server: 156.59.254.122
+  skip-cert-verify: true
+  sni: sg.zen.fastline0927.com
+  type: hysteria2
+  udp: true

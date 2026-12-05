@@ -67,3 +67,12 @@ proxies:
     headers:
       Host: server32.beheshtbaneh.com
     path: /
+- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
+  name: 15|🇺🇸 美国|@ripaojiedian
+  password: RZFRJEdyQQ3JKgYhzhXjhuX1
+  port: 443
+  server: 143.203.81.124
+  skip-cert-verify: true
+  sni: us1.fastline0927.com
+  type: hysteria2
+  udp: true
