@@ -158,57 +158,59 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- auth: kmFFq58o-3S3CApfRMdeNjnA
-  name: 15|🇹🇼 台湾4|@ripaojiedian
-  password: kmFFq58o-3S3CApfRMdeNjnA
+- name: 15|🇩🇪 德国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: sky2.tw.fastline0927.com
+  server: de004.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: sky2.tw.fastline0927.com
-  type: hysteria2
+  sni: de004.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- auth: VY9hhRzFmJB5-lsWGx7BZwop
-  name: 15|🇹🇼 台湾7|@ripaojiedian
-  password: VY9hhRzFmJB5-lsWGx7BZwop
+- name: 15|🇬🇧 英国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: se1.tw.fastline0927.com
+  server: gb002.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: se1.tw.fastline0927.com
-  type: hysteria2
+  sni: gb002.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- auth: APvw2anQUzbMc2SW8xa4dlyC
-  name: 15|🇹🇼 台湾9|@ripaojiedian
-  password: APvw2anQUzbMc2SW8xa4dlyC
+- name: 15|🇬🇧 英国2|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: xw600.tw.fastinterbf.com
+  server: gb011.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: xw600.tw.fastinterbf.com
-  type: hysteria2
+  sni: gb011.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  name: 15|🇺🇸 美国2|@ripaojiedian
-  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
+- name: 15|🇸🇬 新加坡|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: ra1.us.fastinterbf.com
+  server: sg001.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: ra1.us.fastinterbf.com
-  type: hysteria2
+  sni: sg001.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- auth: N1_cT1DWTo8QV5q0GckpOynd
-  name: 15|🇲🇾 马来西亚2|@ripaojiedian
-  password: N1_cT1DWTo8QV5q0GckpOynd
+- name: 15|🇺🇸 美国2|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: 156.59.62.115
+  server: us014.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: my.zen.fastline0927.com
-  type: hysteria2
+  sni: us014.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- auth: N9kW-AdFjlHU9gmKKqGa0bxN
-  name: 15|🇰🇷 韩国2|@ripaojiedian
-  password: N9kW-AdFjlHU9gmKKqGa0bxN
+- name: 15|🇺🇸 美国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: se1.kr.fastline0927.com
+  server: us010.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: se1.kr.fastline0927.com
-  type: hysteria2
+  sni: us010.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
+- name: 15|🇭🇰 香港|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: hk002.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: hk002.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
