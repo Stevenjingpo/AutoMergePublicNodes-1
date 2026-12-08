@@ -182,35 +182,11 @@ proxies:
   sni: gb011.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 15|🇸🇬 新加坡|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+- name: 15|🇹🇼 台湾1|@ripaojiedian
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: sg001.fjolskylduoryggisverndar.com
+  server: zhilegelian444.bpca2026.top
   skip-cert-verify: true
-  sni: sg001.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 15|🇺🇸 美国2|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us014.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us014.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 15|🇺🇸 美国|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us010.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us010.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 15|🇭🇰 香港|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: hk002.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: hk002.fjolskylduoryggisverndar.com
-  type: anytls
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
   udp: true
