@@ -25,11 +25,11 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: 15|🇭🇰 香港|@ripaojiedian
-  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
-  port: 27110
-  server: hkff.fzvip1.com
+- name: 15|🇹🇼 台湾1|@ripaojiedian
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
   skip-cert-verify: true
-  sni: www.biliimg.com
+  sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
