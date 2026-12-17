@@ -28,10 +28,10 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 15|🇹🇼 台湾4|@ripaojiedian
+  name: 15|🇭🇰 香港3|@ripaojiedian
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 11371
-  server: 136.176.200.6
+  port: 1270
+  server: 87.83.171.8
   servername: xmfhlpy.com
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
@@ -43,8 +43,8 @@ proxies:
   cipher: auto
   name: 16|台湾4|@ripaojiedian
   network: tcp
-  port: '11371'
-  server: 136.176.200.6
+  port: '1270'
+  server: 136.176.200.8
   servername: xmfhlpy.com
   tls: true
   type: vmess
