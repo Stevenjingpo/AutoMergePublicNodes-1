@@ -151,11 +151,10 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  client-fingerprint: chrome
-  name: 15|🇭🇰 香港3|@ripaojiedian
+  name: 15|🇯🇵 日本6|@ripaojiedian
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 1270
-  server: 87.83.171.8
+  port: 11371
+  server: 82.47.148.33
   servername: xmfhlpy.com
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
@@ -174,30 +173,10 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 16|台湾4|@ripaojiedian
-  network: tcp
-  port: '1270'
-  server: 136.176.200.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: 16|日本6|@ripaojiedian
   network: tcp
-  port: '1270'
-  server: 163.8.44.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 16|香港3|@ripaojiedian
-  network: tcp
-  port: '1270'
-  server: 87.83.171.8
+  port: '11371'
+  server: 82.47.148.33
   servername: xmfhlpy.com
   tls: true
   type: vmess
