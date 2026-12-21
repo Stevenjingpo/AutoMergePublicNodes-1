@@ -27,13 +27,13 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 15|🇯🇵 日本6|@ripaojiedian
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 11371
-  server: 82.47.148.33
+  name: 15|🇺🇸 美国4|@ripaojiedian
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  port: 1270
+  server: 82.110.49.17
   servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
+  sni: www.biliimg.com
   tls: true
   type: vmess
   udp: true

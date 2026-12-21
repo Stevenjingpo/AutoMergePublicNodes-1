@@ -151,13 +151,13 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 15|🇯🇵 日本6|@ripaojiedian
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 11371
-  server: 82.47.148.33
+  name: 15|🇺🇸 美国4|@ripaojiedian
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  port: 1270
+  server: 82.110.49.17
   servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
+  sni: www.biliimg.com
   tls: true
   type: vmess
   udp: true
@@ -171,12 +171,85 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
+- client-fingerprint: chrome
+  name: 15|🇭🇰 香港3|@ripaojiedian
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- cipher: aes-256-gcm
+  name: 15|🇨🇦 加拿大|@ripaojiedian
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.144
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 15|🇸🇬 新加坡3|@ripaojiedian
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.209
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 16|日本6|@ripaojiedian
+  name: 16|加拿大2|@ripaojiedian
   network: tcp
   port: '11371'
-  server: 82.47.148.33
+  server: 178.93.212.96
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 16|加拿大3|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 178.93.212.143
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 16|印度|@ripaojiedian
+  network: tcp
+  port: '11371'
+  server: 155.117.141.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 16|新加坡|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 16|新加坡2|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 151.247.107.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 16|美国4|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 82.110.49.17
   servername: xmfhlpy.com
   tls: true
   type: vmess
