@@ -28,12 +28,12 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 15|🇺🇸 美国4|@ripaojiedian
-  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  password: dd2f6b2f-2813-4670-8019-dc557bec628e
   port: 1270
-  server: 82.110.49.17
+  server: 176.116.35.17
   servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: www.biliimg.com
+  sni: www.lamer.com
   tls: true
   type: vmess
   udp: true
