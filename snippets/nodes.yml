@@ -151,15 +151,15 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 15|🇺🇸 美国4|@ripaojiedian
-  password: dd2f6b2f-2813-4670-8019-dc557bec628e
-  port: 1270
-  server: 176.116.35.17
+  name: 15|🇺🇸 美国5|@ripaojiedian
+  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+  port: 22301
+  server: 38.106.19.247
   servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: www.lamer.com
+  sni: qwec35.sadmartini.com
   tls: true
-  type: vmess
+  type: trojan
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
@@ -171,19 +171,47 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
+- client-fingerprint: random
+  name: 15|🇰🇷 韩国|@ripaojiedian
+  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+  port: 36779
+  server: 177.2.20.245
+  skip-cert-verify: true
+  sni: www.lamer.com
+  type: anytls
+  udp: true
 - cipher: aes-256-gcm
-  name: 15|🇺🇸 美国5|@ripaojiedian
+  name: 15|🇸🇬 新加坡2|@ripaojiedian
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 216.122.186.45
+  server: 91.124.168.9
   type: ss
   udp: true
+- client-fingerprint: chrome
+  name: 15|🇭🇰 香港2|@ripaojiedian
+  password: f3153267-c42e-44fc-ae94-b625701af006
+  port: 35754
+  server: 177.2.20.245
+  skip-cert-verify: true
+  sni: www.lamer.com
+  type: anytls
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 16|新加坡|@ripaojiedian
+  network: tcp
+  port: '11371'
+  server: 91.124.168.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 16|美国4|@ripaojiedian
   network: tcp
-  port: '1270'
-  server: 176.116.35.17
+  port: '11371'
+  server: 188.208.49.15
   servername: xmfhlpy.com
   tls: true
   type: vmess

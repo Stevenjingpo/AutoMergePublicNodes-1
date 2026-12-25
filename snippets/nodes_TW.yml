@@ -27,14 +27,14 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 15|🇺🇸 美国4|@ripaojiedian
-  password: dd2f6b2f-2813-4670-8019-dc557bec628e
-  port: 1270
-  server: 176.116.35.17
+  name: 15|🇺🇸 美国5|@ripaojiedian
+  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+  port: 22301
+  server: 38.106.19.247
   servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: www.lamer.com
+  sni: qwec35.sadmartini.com
   tls: true
-  type: vmess
+  type: trojan
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
