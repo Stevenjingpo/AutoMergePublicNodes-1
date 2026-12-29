@@ -67,26 +67,11 @@ proxies:
     headers:
       Host: server32.beheshtbaneh.com
     path: /
-- alterId: 0
-  cipher: auto
-  name: 15|🇺🇸 美国4|@ripaojiedian
+- name: 15|🇺🇸 美国5|@ripaojiedian
   password: fa44af33-4a12-4967-838a-23cbf2c1b21f
-  port: 1270
-  server: 173.232.186.35
-  servername: xmfhlpy.com
+  port: 22301
+  server: 38.106.19.247
   skip-cert-verify: true
   sni: qwec35.sadmartini.com
-  tls: true
-  type: vmess
+  type: trojan
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 16|美国4|@ripaojiedian
-  network: tcp
-  port: '1270'
-  server: 173.232.186.35
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

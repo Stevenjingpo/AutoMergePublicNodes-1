@@ -123,60 +123,24 @@ proxies:
     headers:
       Host: server32.beheshtbaneh.com
     path: /
-- alterId: 0
-  cipher: auto
-  name: 15|🇺🇸 美国4|@ripaojiedian
+- name: 15|🇺🇸 美国5|@ripaojiedian
   password: fa44af33-4a12-4967-838a-23cbf2c1b21f
-  port: 1270
-  server: 173.232.186.35
-  servername: xmfhlpy.com
+  port: 22301
+  server: 38.106.19.247
   skip-cert-verify: true
   sni: qwec35.sadmartini.com
-  tls: true
-  type: vmess
+  type: trojan
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 15|🇩🇪 德国|@ripaojiedian
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.145
-  type: ss
-  udp: true
-- client-fingerprint: random
-  name: 15|🇰🇷 韩国2|@ripaojiedian
-  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
-  port: 36779
-  server: 177.2.20.241
+- name: 15|🇹🇼 台湾2|@ripaojiedian
+  network: ws
+  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+  port: 443
+  server: zhilegelian444.bpca2026.top
   skip-cert-verify: true
-  sni: www.lamer.com
-  type: anytls
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
   udp: true
-- client-fingerprint: chrome
-  name: 15|🇯🇵 日本5|@ripaojiedian
-  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  port: 24160
-  server: jp-1.fzvip1.com
-  skip-cert-verify: true
-  sni: www.mihoyo.com
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  name: 15|🇸🇬 新加坡2|@ripaojiedian
-  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  port: 24200
-  server: hk-1.fzvip1.com
-  skip-cert-verify: true
-  sni: www.lamer.com.sg
-  type: anytls
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 16|美国4|@ripaojiedian
-  network: tcp
-  port: '1270'
-  server: 173.232.186.35
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: /images
